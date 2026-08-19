@@ -1,0 +1,7 @@
+{
+  "name": "alarcon-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
